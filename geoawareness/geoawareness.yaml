@@ -31,7 +31,7 @@ components:
         clientCredentials:
           tokenUrl: https://auth.example.com/oauth/token
           scopes:
-            interuss.geoawareness.direct_automated_test: >-
+            interuss.geospatial_map.direct_automated_test: >-
               Client may create geo-awareness tests, read their status, mark
               them done, and clear areas of constraints this interface created.
       description: >-
@@ -207,7 +207,7 @@ paths:
         removed by its own id or by clear-area.
       security:
         - TestAuthority:
-            - interuss.geoawareness.direct_automated_test
+            - interuss.geospatial_map.direct_automated_test
       requestBody:
         required: true
         content:
@@ -266,7 +266,7 @@ paths:
         Deleted rather than 404.
       security:
         - TestAuthority:
-            - interuss.geoawareness.direct_automated_test
+            - interuss.geospatial_map.direct_automated_test
       responses:
         "200":
           description: The test exists.
@@ -301,7 +301,7 @@ paths:
         the current record.
       security:
         - TestAuthority:
-            - interuss.geoawareness.direct_automated_test
+            - interuss.geospatial_map.direct_automated_test
       responses:
         "202":
           description: Deletion has started, is in progress, or already finished.
@@ -338,7 +338,7 @@ paths:
         The call is rejected when an intersecting test is still Activating or Deactivating.
       security:
         - TestAuthority:
-            - interuss.geoawareness.direct_automated_test
+            - interuss.geospatial_map.direct_automated_test
       requestBody:
         required: true
         content:
